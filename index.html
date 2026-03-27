@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Wire Atlas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <header class="hero">
+      <div class="hero__meta">
+        <span class="hero__chip">WIRE ARCHIVE</span>
+        <span class="hero__chip">CORE CORPUS</span>
+      </div>
+      <p class="hero__eyebrow">The Wire Academic Atlas</p>
+      <h1>失落都市的学术回声</h1>
+      <p class="hero__lede">
+        一座参考《失落星船：马拉松》气质构建的科幻档案站。这里不复刻原站，而是借用其高对比、
+        硬边界面与扫描式情绪，用来展示《The Wire》论文库的最终分析成果。
+      </p>
+      <div class="hero__stats" id="hero-stats"></div>
+    </header>
+
+    <main class="layout">
+      <section class="panel panel--wide reveal">
+        <div class="panel__head">
+          <p class="panel__kicker">Final Findings</p>
+          <h2>核心结论</h2>
+        </div>
+        <div class="finding-grid" id="findings"></div>
+      </section>
+
+      <section class="panel reveal">
+        <div class="panel__head">
+          <p class="panel__kicker">Controls</p>
+          <h2>检索终端</h2>
+        </div>
+        <div class="controls">
+          <label>
+            关键词
+            <input id="search" type="search" placeholder="例如: education, Omar, Hamsterdam" />
+          </label>
+          <label>
+            学科领域
+            <select id="domain-filter">
+              <option value="">全部领域</option>
+            </select>
+          </label>
+          <label>
+            相关性
+            <select id="relevance-filter">
+              <option value="">全部</option>
+              <option value="direct_wire_focus">Direct Wire Focus</option>
+              <option value="contextual_or_comparative">Contextual</option>
+              <option value="uncertain">Uncertain</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <section class="panel panel--wide reveal">
+        <div class="panel__head">
+          <p class="panel__kicker">Corpus</p>
+          <h2>核心论文索引</h2>
+        </div>
+        <div id="paper-grid" class="paper-grid"></div>
+      </section>
+
+      <section class="panel reveal">
+        <div class="panel__head">
+          <p class="panel__kicker">Hotspots</p>
+          <h2>剧集热点</h2>
+        </div>
+        <div id="episode-hotspots" class="stack"></div>
+      </section>
+
+      <section class="panel reveal">
+        <div class="panel__head">
+          <p class="panel__kicker">Density</p>
+          <h2>领域分布</h2>
+        </div>
+        <div id="domain-density" class="stack"></div>
+      </section>
+
+      <section class="panel panel--wide reveal">
+        <div class="panel__head">
+          <p class="panel__kicker">Method</p>
+          <h2>方法与边界</h2>
+        </div>
+        <div class="method-copy">
+          <p>
+            站内展示的是最终核心语料：先对下载文件做有效性清洗，再去重为 canonical papers，
+            排除外围/噪声条目，最后用启发式规则完成论文到具体集数的链接。
+          </p>
+          <p>
+            这意味着这里展示的是“有根据的研究地图”，而不是逐页逐段的全文引文网络。它适合做宏观观察、
+            密度分析和研究线索导航，不适合代替逐篇精读。
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <template id="paper-card-template">
+      <article class="paper-card">
+        <div class="paper-card__top">
+          <span class="paper-card__id"></span>
+          <span class="paper-card__relevance"></span>
+        </div>
+        <h3></h3>
+        <p class="paper-card__meta"></p>
+        <p class="paper-card__domain"></p>
+        <div class="paper-card__episodes"></div>
+      </article>
+    </template>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,105 @@
+{
+  "generatedAt": "2026-03-26T16:09:04.904611+00:00",
+  "canonicalPapers": 43,
+  "excludedItems": 6,
+  "coreCorpus": 37,
+  "linkedCorePapers": 37,
+  "coreLinks": 124,
+  "domainCounts": {
+    "Education": 3,
+    "Other": 3,
+    "Television Studies": 8,
+    "Literature / Narrative Studies": 9,
+    "Political Science": 4,
+    "Urban Studies": 2,
+    "Sociology": 3,
+    "Gender / Race Studies": 3,
+    "Philosophy / Ethics": 2
+  },
+  "relevanceCounts": {
+    "direct_wire_focus": 18,
+    "uncertain": 11,
+    "contextual_or_comparative": 8
+  },
+  "seasonCounts": {
+    "4": 14,
+    "1": 38,
+    "5": 36,
+    "2": 4,
+    "3": 32
+  },
+  "episodeHotspots": [
+    {
+      "id": "s01e01",
+      "title": "The Target",
+      "count": 23,
+      "season": 1
+    },
+    {
+      "id": "s05e10",
+      "title": "-30-",
+      "count": 19,
+      "season": 5
+    },
+    {
+      "id": "s03e04",
+      "title": "Hamsterdam",
+      "count": 17,
+      "season": 3
+    },
+    {
+      "id": "s03e11",
+      "title": "Middle Ground",
+      "count": 11,
+      "season": 3
+    },
+    {
+      "id": "s01e06",
+      "title": "The Wire",
+      "count": 10,
+      "season": 1
+    },
+    {
+      "id": "s04e08",
+      "title": "Corner Boys",
+      "count": 8,
+      "season": 4
+    },
+    {
+      "id": "s05e06",
+      "title": "The Dickensian Aspect",
+      "count": 8,
+      "season": 5
+    },
+    {
+      "id": "s05e01",
+      "title": "More with Less",
+      "count": 4,
+      "season": 5
+    },
+    {
+      "id": "s04e01",
+      "title": "Boys of Summer",
+      "count": 3,
+      "season": 4
+    },
+    {
+      "id": "s04e13",
+      "title": "Final Grades",
+      "count": 3,
+      "season": 4
+    },
+    {
+      "id": "s03e01",
+      "title": "Time After Time",
+      "count": 3,
+      "season": 3
+    },
+    {
+      "id": "s01e10",
+      "title": "The Cost",
+      "count": 3,
+      "season": 1
+    }
+  ]
+}

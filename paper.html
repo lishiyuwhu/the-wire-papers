@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paper Detail</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <main class="detail-shell">
+      <a class="back-link" href="./index.html">← 返回总览</a>
+      <section class="hero detail-hero">
+        <p class="hero__eyebrow">Paper Detail</p>
+        <h1 id="paper-title">Loading...</h1>
+        <p class="hero__lede" id="paper-meta"></p>
+        <div class="hero__stats" id="paper-statline"></div>
+      </section>
+
+      <section class="layout detail-layout">
+        <section class="panel panel--wide">
+          <div class="panel__head">
+            <p class="panel__kicker">Record</p>
+            <h2>论文档案</h2>
+          </div>
+          <div class="detail-grid" id="paper-record"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel__head">
+            <p class="panel__kicker">Episode Links</p>
+            <h2>关联剧集</h2>
+          </div>
+          <div class="stack" id="episode-links"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel__head">
+            <p class="panel__kicker">Signals</p>
+            <h2>分析线索</h2>
+          </div>
+          <div class="stack" id="paper-evidence"></div>
+        </section>
+      </section>
+    </main>
+    <script type="module" src="./paper.js"></script>
+  </body>
+</html>

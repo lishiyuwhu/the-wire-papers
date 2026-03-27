@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Domain Detail</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <main class="detail-shell">
+      <a class="back-link" href="./index.html">← 返回总览</a>
+      <section class="hero detail-hero">
+        <p class="hero__eyebrow">Domain Detail</p>
+        <h1 id="domain-title">Loading...</h1>
+        <p class="hero__lede" id="domain-meta"></p>
+        <div class="hero__stats" id="domain-statline"></div>
+      </section>
+
+      <section class="layout detail-layout">
+        <section class="panel panel--wide">
+          <div class="panel__head">
+            <p class="panel__kicker">Profile</p>
+            <h2>领域画像</h2>
+          </div>
+          <div class="detail-grid" id="domain-record"></div>
+        </section>
+
+        <section class="panel panel--wide">
+          <div class="panel__head">
+            <p class="panel__kicker">Papers</p>
+            <h2>该领域论文</h2>
+          </div>
+          <div class="paper-grid" id="domain-papers"></div>
+        </section>
+      </section>
+    </main>
+    <script type="module" src="./domain.js"></script>
+  </body>
+</html>

@@ -1,0 +1,1361 @@
+[
+  {
+    "id": "paper-0001",
+    "title": "Teaching HBO's The Wire",
+    "year": 2011,
+    "authors": [
+      "Andrew F. Moore"
+    ],
+    "domain": "Education",
+    "relevance": "direct_wire_focus",
+    "subtopics": [
+      "Teaching",
+      "Education",
+      "Pedagogy"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s04e01",
+        "title": "Boys of Summer",
+        "type": "strong_inference",
+        "confidence": 0.8
+      },
+      {
+        "id": "s04e08",
+        "title": "Corner Boys",
+        "type": "strong_inference",
+        "confidence": 0.8
+      },
+      {
+        "id": "s04e13",
+        "title": "Final Grades",
+        "type": "strong_inference",
+        "confidence": 0.8
+      },
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.58
+      },
+      {
+        "id": "s01e06",
+        "title": "The Wire",
+        "type": "theme_match",
+        "confidence": 0.58
+      },
+      {
+        "id": "s05e10",
+        "title": "-30-",
+        "type": "theme_match",
+        "confidence": 0.58
+      }
+    ]
+  },
+  {
+    "id": "paper-0003",
+    "title": "Following the Money",
+    "year": 2014,
+    "authors": [
+      "Sven Cvek"
+    ],
+    "domain": "Other",
+    "relevance": "uncertain",
+    "subtopics": [],
+    "relatedEpisodes": [
+      {
+        "id": "s02e01",
+        "title": "Ebb Tide",
+        "type": "strong_inference",
+        "confidence": 0.78
+      },
+      {
+        "id": "s02e12",
+        "title": "Port in a Storm",
+        "type": "strong_inference",
+        "confidence": 0.78
+      },
+      {
+        "id": "s03e04",
+        "title": "Hamsterdam",
+        "type": "strong_inference",
+        "confidence": 0.78
+      }
+    ]
+  },
+  {
+    "id": "paper-0004",
+    "title": "The showrunner as televisual \"auteur\"",
+    "year": 2021,
+    "authors": [
+      "Dawid Junke"
+    ],
+    "domain": "Television Studies",
+    "relevance": "contextual_or_comparative",
+    "subtopics": [
+      "Television Form",
+      "Seriality",
+      "HBO"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.62
+      },
+      {
+        "id": "s01e06",
+        "title": "The Wire",
+        "type": "theme_match",
+        "confidence": 0.62
+      },
+      {
+        "id": "s05e10",
+        "title": "-30-",
+        "type": "theme_match",
+        "confidence": 0.62
+      }
+    ]
+  },
+  {
+    "id": "paper-0005",
+    "title": "The Wire – Bush–Era Fable",
+    "year": 2009,
+    "authors": [
+      "P. Dreier"
+    ],
+    "domain": "Literature / Narrative Studies",
+    "relevance": "direct_wire_focus",
+    "subtopics": [
+      "Narrative",
+      "Realism",
+      "Intertextuality"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s03e04",
+        "title": "Hamsterdam",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s05e06",
+        "title": "The Dickensian Aspect",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s05e10",
+        "title": "-30-",
+        "type": "theme_match",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "id": "paper-0006",
+    "title": "This is not Marketing. This is HBO",
+    "year": 2014,
+    "authors": [
+      "Mélanie Bourdaa"
+    ],
+    "domain": "Television Studies",
+    "relevance": "contextual_or_comparative",
+    "subtopics": [
+      "Television Form",
+      "Seriality",
+      "HBO"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.58
+      },
+      {
+        "id": "s01e06",
+        "title": "The Wire",
+        "type": "theme_match",
+        "confidence": 0.58
+      },
+      {
+        "id": "s05e10",
+        "title": "-30-",
+        "type": "strong_inference",
+        "confidence": 0.72
+      },
+      {
+        "id": "s05e02",
+        "title": "Unconfirmed Reports",
+        "type": "strong_inference",
+        "confidence": 0.72
+      },
+      {
+        "id": "s05e05",
+        "title": "React Quotes",
+        "type": "strong_inference",
+        "confidence": 0.72
+      },
+      {
+        "id": "s05e09",
+        "title": "Late Editions",
+        "type": "strong_inference",
+        "confidence": 0.72
+      }
+    ]
+  },
+  {
+    "id": "paper-0007",
+    "title": "Narrative Complexity in Contemporary American Television",
+    "year": 2006,
+    "authors": [
+      "Jason Mittell"
+    ],
+    "domain": "Literature / Narrative Studies",
+    "relevance": "contextual_or_comparative",
+    "subtopics": [
+      "Narrative",
+      "Realism",
+      "Intertextuality"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s03e04",
+        "title": "Hamsterdam",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s05e06",
+        "title": "The Dickensian Aspect",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s05e10",
+        "title": "-30-",
+        "type": "theme_match",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "id": "paper-0008",
+    "title": "Fiction and Reality in HBO's Treme",
+    "year": 2012,
+    "authors": [
+      "Catherine Dessinges"
+    ],
+    "domain": "Political Science",
+    "relevance": "contextual_or_comparative",
+    "subtopics": [
+      "Policy",
+      "Governance",
+      "Capitalism"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.58
+      },
+      {
+        "id": "s01e06",
+        "title": "The Wire",
+        "type": "theme_match",
+        "confidence": 0.58
+      },
+      {
+        "id": "s05e10",
+        "title": "-30-",
+        "type": "theme_match",
+        "confidence": 0.58
+      }
+    ]
+  },
+  {
+    "id": "paper-0009",
+    "title": "Political geographies of the object",
+    "year": 2013,
+    "authors": [
+      "K. Meehan"
+    ],
+    "domain": "Urban Studies",
+    "relevance": "uncertain",
+    "subtopics": [
+      "Baltimore",
+      "Urban Decay",
+      "City Space"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s03e01",
+        "title": "Time After Time",
+        "type": "strong_inference",
+        "confidence": 0.72
+      },
+      {
+        "id": "s03e04",
+        "title": "Hamsterdam",
+        "type": "strong_inference",
+        "confidence": 0.72
+      },
+      {
+        "id": "s05e01",
+        "title": "More with Less",
+        "type": "strong_inference",
+        "confidence": 0.72
+      }
+    ]
+  },
+  {
+    "id": "paper-0010",
+    "title": "Noir into history",
+    "year": 2010,
+    "authors": [
+      "John Kraniauskas"
+    ],
+    "domain": "Literature / Narrative Studies",
+    "relevance": "uncertain",
+    "subtopics": [
+      "Narrative",
+      "Realism",
+      "Intertextuality"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s03e04",
+        "title": "Hamsterdam",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s05e06",
+        "title": "The Dickensian Aspect",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s05e10",
+        "title": "-30-",
+        "type": "theme_match",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "id": "paper-0011",
+    "title": "Illustrating Human Behavior Theories",
+    "year": 2021,
+    "authors": [
+      "J. Taliaferro"
+    ],
+    "domain": "Sociology",
+    "relevance": "uncertain",
+    "subtopics": [
+      "Crime",
+      "Social Order",
+      "Institutions"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e03",
+        "title": "The Buys",
+        "type": "theme_match",
+        "confidence": 0.67
+      },
+      {
+        "id": "s02e09",
+        "title": "Stray Rounds",
+        "type": "theme_match",
+        "confidence": 0.67
+      },
+      {
+        "id": "s03e04",
+        "title": "Hamsterdam",
+        "type": "theme_match",
+        "confidence": 0.67
+      },
+      {
+        "id": "s04e08",
+        "title": "Corner Boys",
+        "type": "theme_match",
+        "confidence": 0.67
+      }
+    ]
+  },
+  {
+    "id": "paper-0012",
+    "title": "HBO's Original Voices",
+    "year": 2018,
+    "authors": [
+      "V. McCollum"
+    ],
+    "domain": "Television Studies",
+    "relevance": "contextual_or_comparative",
+    "subtopics": [
+      "Television Form",
+      "Seriality",
+      "HBO"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.58
+      },
+      {
+        "id": "s01e06",
+        "title": "The Wire",
+        "type": "theme_match",
+        "confidence": 0.58
+      },
+      {
+        "id": "s05e10",
+        "title": "-30-",
+        "type": "theme_match",
+        "confidence": 0.58
+      }
+    ]
+  },
+  {
+    "id": "paper-0013",
+    "title": "Revisiting the Dickensian echo",
+    "year": 2019,
+    "authors": [
+      "Pablo Ruano San Segundo"
+    ],
+    "domain": "Literature / Narrative Studies",
+    "relevance": "uncertain",
+    "subtopics": [
+      "Narrative",
+      "Realism",
+      "Intertextuality"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s05e06",
+        "title": "The Dickensian Aspect",
+        "type": "explicit",
+        "confidence": 0.95
+      }
+    ]
+  },
+  {
+    "id": "paper-0014",
+    "title": "Republic on the Wire",
+    "year": 2018,
+    "authors": [
+      "Chuck Tryon"
+    ],
+    "domain": "Political Science",
+    "relevance": "direct_wire_focus",
+    "subtopics": [
+      "Policy",
+      "Governance",
+      "Capitalism"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s03e01",
+        "title": "Time After Time",
+        "type": "strong_inference",
+        "confidence": 0.7
+      },
+      {
+        "id": "s03e04",
+        "title": "Hamsterdam",
+        "type": "strong_inference",
+        "confidence": 0.7
+      },
+      {
+        "id": "s03e11",
+        "title": "Middle Ground",
+        "type": "strong_inference",
+        "confidence": 0.7
+      },
+      {
+        "id": "s05e01",
+        "title": "More with Less",
+        "type": "strong_inference",
+        "confidence": 0.7
+      }
+    ]
+  },
+  {
+    "id": "paper-0015",
+    "title": "Masculinity in The Wire",
+    "year": 2021,
+    "authors": [
+      "T. Krijnen"
+    ],
+    "domain": "Gender / Race Studies",
+    "relevance": "direct_wire_focus",
+    "subtopics": [
+      "Race",
+      "Masculinity",
+      "Identity"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.68
+      },
+      {
+        "id": "s03e11",
+        "title": "Middle Ground",
+        "type": "theme_match",
+        "confidence": 0.68
+      },
+      {
+        "id": "s04e08",
+        "title": "Corner Boys",
+        "type": "theme_match",
+        "confidence": 0.68
+      }
+    ]
+  },
+  {
+    "id": "paper-0018",
+    "title": "From the Mind of David Simon: A Case for the Showrunner Approach",
+    "year": 2017,
+    "authors": [
+      "Mikkel Bo Brendstrup Jensen"
+    ],
+    "domain": "Television Studies",
+    "relevance": "direct_wire_focus",
+    "subtopics": [
+      "Television Form",
+      "Seriality",
+      "HBO"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.62
+      },
+      {
+        "id": "s01e06",
+        "title": "The Wire",
+        "type": "theme_match",
+        "confidence": 0.62
+      },
+      {
+        "id": "s05e10",
+        "title": "-30-",
+        "type": "theme_match",
+        "confidence": 0.62
+      }
+    ]
+  },
+  {
+    "id": "paper-0019",
+    "title": "Las series de televisión como objeto de estudio multidisciplinar",
+    "year": 2023,
+    "authors": [
+      "J. Segarra-Saavedra"
+    ],
+    "domain": "Television Studies",
+    "relevance": "contextual_or_comparative",
+    "subtopics": [
+      "Television Form",
+      "Seriality",
+      "HBO"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.58
+      },
+      {
+        "id": "s01e06",
+        "title": "The Wire",
+        "type": "theme_match",
+        "confidence": 0.58
+      },
+      {
+        "id": "s03e04",
+        "title": "Hamsterdam",
+        "type": "theme_match",
+        "confidence": 0.58
+      },
+      {
+        "id": "s05e10",
+        "title": "-30-",
+        "type": "theme_match",
+        "confidence": 0.58
+      }
+    ]
+  },
+  {
+    "id": "paper-0020",
+    "title": "Representations of Education",
+    "year": 2010,
+    "authors": [
+      "James D Trier"
+    ],
+    "domain": "Education",
+    "relevance": "uncertain",
+    "subtopics": [
+      "Teaching",
+      "Education",
+      "Pedagogy"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s04e01",
+        "title": "Boys of Summer",
+        "type": "strong_inference",
+        "confidence": 0.8
+      },
+      {
+        "id": "s04e08",
+        "title": "Corner Boys",
+        "type": "strong_inference",
+        "confidence": 0.8
+      },
+      {
+        "id": "s04e13",
+        "title": "Final Grades",
+        "type": "strong_inference",
+        "confidence": 0.8
+      }
+    ]
+  },
+  {
+    "id": "paper-0022",
+    "title": "The representation of prohibition in fully-serialised American prestige television",
+    "year": 2016,
+    "authors": [
+      "Daniel Callaghan"
+    ],
+    "domain": "Television Studies",
+    "relevance": "contextual_or_comparative",
+    "subtopics": [
+      "Television Form",
+      "Seriality",
+      "HBO"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.58
+      },
+      {
+        "id": "s01e06",
+        "title": "The Wire",
+        "type": "theme_match",
+        "confidence": 0.58
+      },
+      {
+        "id": "s03e04",
+        "title": "Hamsterdam",
+        "type": "theme_match",
+        "confidence": 0.58
+      },
+      {
+        "id": "s05e10",
+        "title": "-30-",
+        "type": "theme_match",
+        "confidence": 0.58
+      }
+    ]
+  },
+  {
+    "id": "paper-0025",
+    "title": "Race, Poverty, and Narcocapitalism",
+    "year": 2020,
+    "authors": [
+      "Michael Johnson"
+    ],
+    "domain": "Political Science",
+    "relevance": "uncertain",
+    "subtopics": [
+      "Policy",
+      "Governance",
+      "Capitalism"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.68
+      },
+      {
+        "id": "s03e11",
+        "title": "Middle Ground",
+        "type": "theme_match",
+        "confidence": 0.68
+      },
+      {
+        "id": "s04e08",
+        "title": "Corner Boys",
+        "type": "theme_match",
+        "confidence": 0.68
+      }
+    ]
+  },
+  {
+    "id": "paper-0026",
+    "title": "The Wire and the Disenchantment of the Outsider",
+    "year": 2019,
+    "authors": [
+      "M. Jensen"
+    ],
+    "domain": "Other",
+    "relevance": "direct_wire_focus",
+    "subtopics": [],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "strong_inference",
+        "confidence": 0.82
+      },
+      {
+        "id": "s01e10",
+        "title": "The Cost",
+        "type": "strong_inference",
+        "confidence": 0.82
+      },
+      {
+        "id": "s03e11",
+        "title": "Middle Ground",
+        "type": "strong_inference",
+        "confidence": 0.82
+      }
+    ]
+  },
+  {
+    "id": "paper-0027",
+    "title": "Reflections on Teaching The Wire",
+    "year": 2018,
+    "authors": [
+      "L. Johnson"
+    ],
+    "domain": "Education",
+    "relevance": "direct_wire_focus",
+    "subtopics": [
+      "Teaching",
+      "Education",
+      "Pedagogy"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s04e01",
+        "title": "Boys of Summer",
+        "type": "strong_inference",
+        "confidence": 0.8
+      },
+      {
+        "id": "s04e08",
+        "title": "Corner Boys",
+        "type": "strong_inference",
+        "confidence": 0.8
+      },
+      {
+        "id": "s04e13",
+        "title": "Final Grades",
+        "type": "strong_inference",
+        "confidence": 0.8
+      }
+    ]
+  },
+  {
+    "id": "paper-0029",
+    "title": "From Rationalism to Realism in The Wire",
+    "year": 2016,
+    "authors": [
+      "Matija Jelača"
+    ],
+    "domain": "Literature / Narrative Studies",
+    "relevance": "direct_wire_focus",
+    "subtopics": [
+      "Narrative",
+      "Realism",
+      "Intertextuality"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s03e04",
+        "title": "Hamsterdam",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s05e06",
+        "title": "The Dickensian Aspect",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s05e10",
+        "title": "-30-",
+        "type": "theme_match",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "id": "paper-0030",
+    "title": "\"No one wins\" - The Wire and drug policy",
+    "year": 2014,
+    "authors": [
+      "Stephen Wakeman"
+    ],
+    "domain": "Sociology",
+    "relevance": "direct_wire_focus",
+    "subtopics": [
+      "Crime",
+      "Social Order",
+      "Institutions"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s03e04",
+        "title": "Hamsterdam",
+        "type": "strong_inference",
+        "confidence": 0.82
+      },
+      {
+        "id": "s03e11",
+        "title": "Middle Ground",
+        "type": "strong_inference",
+        "confidence": 0.82
+      }
+    ]
+  },
+  {
+    "id": "paper-0031",
+    "title": "Échos en série",
+    "year": 2014,
+    "authors": [
+      "Livio Belloi"
+    ],
+    "domain": "Literature / Narrative Studies",
+    "relevance": "uncertain",
+    "subtopics": [
+      "Narrative",
+      "Realism",
+      "Intertextuality"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s03e04",
+        "title": "Hamsterdam",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s05e06",
+        "title": "The Dickensian Aspect",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s05e10",
+        "title": "-30-",
+        "type": "theme_match",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "id": "paper-0032",
+    "title": "Through The Wire: The Avon Barksdale Story",
+    "year": 2013,
+    "authors": [
+      "Sébastien Lefait"
+    ],
+    "domain": "Literature / Narrative Studies",
+    "relevance": "direct_wire_focus",
+    "subtopics": [
+      "Narrative",
+      "Realism",
+      "Intertextuality"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "strong_inference",
+        "confidence": 0.82
+      },
+      {
+        "id": "s01e09",
+        "title": "Game Day",
+        "type": "strong_inference",
+        "confidence": 0.82
+      },
+      {
+        "id": "s03e11",
+        "title": "Middle Ground",
+        "type": "strong_inference",
+        "confidence": 0.82
+      }
+    ]
+  },
+  {
+    "id": "paper-0033",
+    "title": "Jeux de pouvoirs dans The Wire",
+    "year": 2013,
+    "authors": [
+      "S. Lefebvre"
+    ],
+    "domain": "Other",
+    "relevance": "direct_wire_focus",
+    "subtopics": [],
+    "relatedEpisodes": [
+      {
+        "id": "s03e03",
+        "title": "Dead Soldiers",
+        "type": "strong_inference",
+        "confidence": 0.84
+      },
+      {
+        "id": "s05e09",
+        "title": "Late Editions",
+        "type": "strong_inference",
+        "confidence": 0.84
+      },
+      {
+        "id": "s03e04",
+        "title": "Hamsterdam",
+        "type": "strong_inference",
+        "confidence": 0.84
+      }
+    ]
+  },
+  {
+    "id": "paper-0035",
+    "title": "\"That's the game, yo\"",
+    "year": 2012,
+    "authors": [
+      "Flore Coulouma"
+    ],
+    "domain": "Gender / Race Studies",
+    "relevance": "uncertain",
+    "subtopics": [
+      "Race",
+      "Masculinity",
+      "Identity"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.66
+      },
+      {
+        "id": "s03e11",
+        "title": "Middle Ground",
+        "type": "theme_match",
+        "confidence": 0.66
+      },
+      {
+        "id": "s04e08",
+        "title": "Corner Boys",
+        "type": "theme_match",
+        "confidence": 0.66
+      }
+    ]
+  },
+  {
+    "id": "paper-0036",
+    "title": "The wire and the world",
+    "year": 2009,
+    "authors": [
+      "H. Sheehan"
+    ],
+    "domain": "Literature / Narrative Studies",
+    "relevance": "direct_wire_focus",
+    "subtopics": [
+      "Narrative",
+      "Realism",
+      "Intertextuality"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s03e04",
+        "title": "Hamsterdam",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s05e06",
+        "title": "The Dickensian Aspect",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s05e10",
+        "title": "-30-",
+        "type": "theme_match",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "id": "paper-0039",
+    "title": "Immoral Artistry?",
+    "year": 2024,
+    "authors": [
+      "Sam Shpall"
+    ],
+    "domain": "Philosophy / Ethics",
+    "relevance": "uncertain",
+    "subtopics": [
+      "Ethics",
+      "Philosophy"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e10",
+        "title": "The Cost",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s03e11",
+        "title": "Middle Ground",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s05e10",
+        "title": "-30-",
+        "type": "theme_match",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "id": "paper-0040",
+    "title": "The Wire (HBO 2002-2008)",
+    "year": 2013,
+    "authors": [
+      "Christopher Bigsby"
+    ],
+    "domain": "Television Studies",
+    "relevance": "direct_wire_focus",
+    "subtopics": [
+      "Television Form",
+      "Seriality",
+      "HBO"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.58
+      },
+      {
+        "id": "s01e06",
+        "title": "The Wire",
+        "type": "theme_match",
+        "confidence": 0.58
+      },
+      {
+        "id": "s05e10",
+        "title": "-30-",
+        "type": "theme_match",
+        "confidence": 0.58
+      }
+    ]
+  },
+  {
+    "id": "paper-0043",
+    "title": "Playing Kant at the Court of King Arthur",
+    "year": 2015,
+    "authors": [
+      "Robert Jubb"
+    ],
+    "domain": "Philosophy / Ethics",
+    "relevance": "uncertain",
+    "subtopics": [
+      "Ethics",
+      "Philosophy"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e10",
+        "title": "The Cost",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s03e11",
+        "title": "Middle Ground",
+        "type": "theme_match",
+        "confidence": 0.6
+      },
+      {
+        "id": "s05e10",
+        "title": "-30-",
+        "type": "theme_match",
+        "confidence": 0.6
+      }
+    ]
+  },
+  {
+    "id": "paper-0045",
+    "title": "David Simon's American City",
+    "year": 2019,
+    "authors": [
+      "M. Jensen"
+    ],
+    "domain": "Urban Studies",
+    "relevance": "direct_wire_focus",
+    "subtopics": [
+      "Baltimore",
+      "Urban Decay",
+      "City Space"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.64
+      },
+      {
+        "id": "s02e01",
+        "title": "Ebb Tide",
+        "type": "theme_match",
+        "confidence": 0.64
+      },
+      {
+        "id": "s03e04",
+        "title": "Hamsterdam",
+        "type": "theme_match",
+        "confidence": 0.64
+      },
+      {
+        "id": "s05e01",
+        "title": "More with Less",
+        "type": "theme_match",
+        "confidence": 0.64
+      }
+    ]
+  },
+  {
+    "id": "paper-0046",
+    "title": "Dickensian Realism in 'The Wire'",
+    "year": 2020,
+    "authors": [
+      "Laurena Tsudama"
+    ],
+    "domain": "Literature / Narrative Studies",
+    "relevance": "direct_wire_focus",
+    "subtopics": [
+      "Narrative",
+      "Realism",
+      "Intertextuality"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s05e06",
+        "title": "The Dickensian Aspect",
+        "type": "explicit",
+        "confidence": 0.95
+      }
+    ]
+  },
+  {
+    "id": "paper-0049",
+    "title": "Narco-Capitalist Macbeths in TV Series: Shakespeare's Archive in The Wire (2002-2008) and Breaking Bad (2008-2013)",
+    "year": 2024,
+    "authors": [
+      "V. Huertas"
+    ],
+    "domain": "Political Science",
+    "relevance": "direct_wire_focus",
+    "subtopics": [
+      "Policy",
+      "Governance",
+      "Capitalism"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s03e01",
+        "title": "Time After Time",
+        "type": "strong_inference",
+        "confidence": 0.7
+      },
+      {
+        "id": "s03e04",
+        "title": "Hamsterdam",
+        "type": "strong_inference",
+        "confidence": 0.7
+      },
+      {
+        "id": "s03e11",
+        "title": "Middle Ground",
+        "type": "strong_inference",
+        "confidence": 0.7
+      },
+      {
+        "id": "s05e01",
+        "title": "More with Less",
+        "type": "strong_inference",
+        "confidence": 0.7
+      }
+    ]
+  },
+  {
+    "id": "paper-0050",
+    "title": "La ficcionalidad, los mundos posibles y el true crime sobre el narcotráfico: el caso de David Simon",
+    "year": 2024,
+    "authors": [
+      "Javier Rodríguez Pequeño; José María Rodríguez Santos"
+    ],
+    "domain": "Sociology",
+    "relevance": "direct_wire_focus",
+    "subtopics": [
+      "Crime",
+      "Social Order",
+      "Institutions"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s05e02",
+        "title": "Unconfirmed Reports",
+        "type": "theme_match",
+        "confidence": 0.66
+      },
+      {
+        "id": "s05e10",
+        "title": "-30-",
+        "type": "theme_match",
+        "confidence": 0.66
+      }
+    ]
+  },
+  {
+    "id": "paper-0055",
+    "title": "The representation of prohibition in fully-serialised American prestige television",
+    "year": 2016,
+    "authors": [
+      "Daniel Callaghan"
+    ],
+    "domain": "Television Studies",
+    "relevance": "contextual_or_comparative",
+    "subtopics": [
+      "Television Form",
+      "Seriality",
+      "HBO"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.58
+      },
+      {
+        "id": "s01e06",
+        "title": "The Wire",
+        "type": "theme_match",
+        "confidence": 0.58
+      },
+      {
+        "id": "s03e04",
+        "title": "Hamsterdam",
+        "type": "theme_match",
+        "confidence": 0.58
+      },
+      {
+        "id": "s05e10",
+        "title": "-30-",
+        "type": "theme_match",
+        "confidence": 0.58
+      }
+    ]
+  },
+  {
+    "id": "paper-0060",
+    "title": "The Wire: race, class, and genre",
+    "year": 2012,
+    "authors": [
+      "L. Kennedy"
+    ],
+    "domain": "Gender / Race Studies",
+    "relevance": "direct_wire_focus",
+    "subtopics": [
+      "Race",
+      "Masculinity",
+      "Identity"
+    ],
+    "relatedEpisodes": [
+      {
+        "id": "s01e01",
+        "title": "The Target",
+        "type": "theme_match",
+        "confidence": 0.68
+      },
+      {
+        "id": "s03e11",
+        "title": "Middle Ground",
+        "type": "theme_match",
+        "confidence": 0.68
+      },
+      {
+        "id": "s04e08",
+        "title": "Corner Boys",
+        "type": "theme_match",
+        "confidence": 0.68
+      }
+    ]
+  }
+]
